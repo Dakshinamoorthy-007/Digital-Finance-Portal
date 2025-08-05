@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Budget Calculator</title>
+  <link rel="stylesheet" href="calculator.css" />
+  <link rel="icon" href="NIFL_logo-removebg-preview.png">
+</head>
+<body>
+  <header class="Header">
+    <h1>Budget Calculator</h1>
+  </header>
+
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="schemes.html">Schemes</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="calculator.html">Budget Calculator</a></li>
+    </ul>
+  </nav>
+
+  <section class="calculator-container">
+    <h2>Monthly Budget Planner</h2>
+    <form id="budgetForm">
+      <label>Monthly Income (₹): <input type="number" id="income" required></label>
+      <label>Rent (₹): <input type="number" id="rent" required></label>
+      <label>Food (₹): <input type="number" id="food" required></label>
+      <label>Transport (₹): <input type="number" id="transport" required></label>
+      <label>Utilities (₹): <input type="number" id="utilities" required></label>
+      <label>Other Expenses (₹): <input type="number" id="others" required></label>
+      <button type="button" onclick="calculateBudget()">Calculate</button>
+    </form>
+
+    <div class="result-box" id="resultBox">
+    
+    </div>
+  </section>
+
+  <script src="calculator.js"></script>
+
+    <footer class="footer">
+    <p>Digital Financial Literacy Portal © 2025</p>
+    <p>All Rights are Reserved.</p>
+  </footer>
+</body>
+</html>

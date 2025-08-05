@@ -1,0 +1,264 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f6fc;
+  color: #2c3e50;
+  line-height: 1.6;
+}
+
+.Header {
+  background-color: #0d47a1;
+  color: white;
+  padding: 15px 20px;
+  font-size: 26px;
+}
+
+.navbar {
+  background-color: #1565c0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+  transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: gold;
+}
+
+.burger {
+  display: none;
+  cursor: pointer;
+  flex-direction: column;
+  align-items: center;
+}
+
+.burger div {
+  width: 25px;
+  height: 3px;
+  background: white;
+  margin: 4px;
+}
+
+.menu-text {
+  color: white;
+  font-size: 14px;
+  margin-top: 4px;
+  display: none;
+}
+.hero-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-img {
+  width: 100%;
+  height: auto;
+  max-height: 90vh;
+  display: block;
+  object-fit: cover;
+}
+
+
+marquee {
+  background-color: #0d47a1;
+  color: #fff176;
+  padding: 10px;
+  font-weight: 500;
+  margin-bottom:0px;
+}
+
+/* Advice Cards */
+.maingrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.sidebar, .sidebar2 {
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.sidebar2 {
+  background-color: #d0e8ff;
+  padding:40px;
+}
+
+.sidebar:hover, .sidebar2:hover {
+  transform: scale(1.05);
+}
+
+.featuregrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 40px;
+  justify-content: center;
+}
+
+.feature-card {
+  flex: 1 1 300px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.4s ease;
+}
+
+.feature-card.one {
+  background: linear-gradient(to right, #42a5f5, #478ed1);
+  color: white;
+}
+
+.feature-card.two {
+  background: linear-gradient(to right, #66bb6a, #43a047);
+  color: white;
+}
+
+.feature-card.three {
+  background: linear-gradient(to right, #ffb74d, #f57c00);
+  color: white;
+}
+
+.feature-card:hover {
+  transform: translateY(-14px);
+}
+
+.feature-card button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: white;
+  color: #f57c00;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  text-decoration:none;
+}
+
+.feature-card button:hover {
+  background: #ffe0b2;
+}
+
+.tip-text {
+  margin-top: 12px;
+  font-size: 15.5px;
+  background: #ffffff;
+  color: #f57c00;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border-left: 4px solid #fff3e0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-weight: 500;
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.parallax-section {
+  position: relative;
+  background-image: url('finance literacy.avif');
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 0;
+  padding: 80px 0;
+}
+
+.parallax-section .overlay-content {
+  position: relative;
+  z-index: 1;
+}
+
+
+.parallax-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(13, 71, 161, 0.2); 
+  z-index: 0;
+}
+
+.footer {
+  background-color: #1976d2;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 0px;
+}
+
+
+@media (max-width: 768px) {
+  .burger {
+    display: flex;
+  }
+@media (min-width: 768px) {
+  .hero-img {
+    max-height: 60vh; 
+  }
+}
+
+
+  .menu-text {
+    display: inline-block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    right: 30px;
+    top: 70px;
+    background: #1565c0;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+  @keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+}

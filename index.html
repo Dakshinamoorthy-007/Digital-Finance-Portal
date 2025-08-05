@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Financial Literacy</title>
+  <link rel="stylesheet" href="style.css" >
+  <link rel="icon" href="NIFL_logo-removebg-preview.png">
+</head>
+<body>
+  <header class="Header">
+    <h1>Digital Financial Literacy Portal</h1>
+  </header>
+
+  <nav class="navbar">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="schemes.html">Schemes</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="calculator.html">Budget Calculator</a></li>
+    </ul>
+    <div class="burger" onclick="toggleMenu()">
+      <div></div>
+      <div></div>
+      <div></div>
+      <span class="menu-text">Menu</span>
+    </div>
+  </nav>
+
+  <section class="hero-image-only">
+    <section class="hero-section">
+      <img src="hero image.avif" alt="Hero Banner" class="hero-img">
+    </section>
+  </section>
+
+
+  <marquee>🔔 RBI keeps repo rate unchanged | 📢 Income tax deadline extended | 💹 Mutual funds see 15% growth this year</marquee>
+
+  <section class="parallax-section">
+    <div class="overlay-content">
+
+     
+      <section class="maingrid">
+        <div class="sidebar">
+          <h2>Our Mission</h2>
+          <p>Our mission is to promote financial literacy across India by empowering individuals to make informed decisions, understand government schemes, avoid frauds, and build a secure future.</p>
+        </div>
+        <div class="sidebar2">
+          <h2>Why Financial Literacy Matters?</h2>
+          <p>It’s not just about numbers – it’s about smarter life choices. From saving ₹500 to understanding EMIs, awareness helps avoid scams and build financial freedom.</p>
+        </div>
+        <div class="sidebar2">
+          <h2>Did You Know?</h2>
+          <ul>
+            <li>Only 27% of Indians maintain a budget.</li>
+            <li>Most don't know their credit score.</li>
+            <li>Saving ₹50/day becomes ₹18,000+ in a year.</li>
+            <li>3 in 5 fall for fake investment scams.</li>
+          </ul>
+        </div>
+        <div class="sidebar2">
+          <h2>Common Financial Mistakes</h2>
+          <ul>
+            <li>Not tracking expenses</li>
+            <li>Taking loans blindly</li>
+            <li>No emergency fund</li>
+            <li>Overspending</li>
+            <li>Get-rich schemes</li>
+          </ul>
+        </div>
+        <div class="sidebar2">
+          <h2>Smart Banking Tips</h2>
+          <ul>
+            <li>Enable SMS alerts for every transaction</li>
+            <li>Use net banking with strong passwords</li>
+            <li>Review bank statements monthly</li>
+            <li>Never share OTP or PIN with anyone</li>
+          </ul>
+        </div>
+        <div class="sidebar2">
+          <h2>Beginner Investment Advice</h2>
+          <ul>
+            <li>Start with SIPs in mutual funds</li>
+            <li>Don't fall for ‘guaranteed’ returns</li>
+            <li>Diversify—don’t put all money in one option</li>
+            <li>Learn the basics before investing</li>
+          </ul>
+        </div>
+      </section>
+
+     
+      <section class="featuregrid">
+        <div class="feature-card one">
+          <h2>Financial Awareness</h2>
+          <p>Learn basics of saving, budgeting, and investing in an engaging way.</p>
+        </div>
+        <div class="feature-card two">
+          <h2>Government Schemes</h2>
+          <p>Explore all schemes in simple language – from PMAY to Sukanya Samriddhi Yojana.</p>
+          <button><a href="schemes.html">Explore Schemes</a></button>
+        </div>
+        <div class="feature-card three">
+          <h2>Tips to Save Money</h2>
+          <p>Click below to get your Tip of the Day!</p>
+          <button onclick="generateTip()">Show Tip</button>
+          <p id="dailyTip" class="tip-text"></p>
+        </div>
+      </section>
+
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <p>Digital Financial Literacy Portal © 2025</p>
+    <p>All rights are Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+  function toggleMenu() {
+    const navLinks = document.getElementById('navLinks');
+    navLinks.classList.toggle('active');
+  }
+</script>
+</body>
+</html>
